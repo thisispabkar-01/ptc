@@ -1,4 +1,4 @@
-# Industrial AI MailDesk
+# Industrial AI MailDesk.
 
 **Industrial AI MailDesk** is a production-oriented, multi-tenant B2B email management and automation platform built for import/export companies, industrial suppliers, copper wire manufacturers, networking equipment distributors, and electrical product suppliers.
 
